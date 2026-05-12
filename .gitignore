@@ -1,0 +1,17 @@
+# Virtual Environment
+venv/
+
+# Python cache
+__pycache__/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Generated images
+images/*
+
+# Keep folder
+!images/.gitkeep
+
+# VS Code settings
+.vscode/
